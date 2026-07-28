@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://pastefy.app/KBLg3GnB/raw?part=addon.lua"))()
